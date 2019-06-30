@@ -1,10 +1,10 @@
 # Class diagram
 
-![class-diagram](https://github.com/jeroenfrenken/adpage-app/blob/master/Diagrams/Class.jpg)
+![class-diagram](https://github.com/jeroenfrenken/xamarin-app/blob/master/Diagrams/Class.jpg)
 
 # Use case diagram
 
-![use-case-diagram](https://github.com/jeroenfrenken/adpage-app/blob/master/Diagrams/UseCases.jpg)
+![use-case-diagram](https://github.com/jeroenfrenken/xamarin-app/blob/master/Diagrams/UseCases.jpg)
 
 # Use case scenarios
 
